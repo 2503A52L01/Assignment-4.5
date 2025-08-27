@@ -1,0 +1,65 @@
+{
+  "emails": [
+    {
+      "id": 1,
+      "text": "I have not received my invoice for last month.",
+      "category": "Billing",
+      "description": "Customer missing invoice"
+    },
+    {
+      "id": 2,
+      "text": "My internet connection keeps dropping randomly throughout the day.",
+      "category": "Technical Support",
+      "description": "Internet connectivity issues"
+    },
+    {
+      "id": 3,
+      "text": "I love your new mobile app interface! It's very user-friendly.",
+      "category": "Feedback",
+      "description": "Positive feedback about mobile app"
+    },
+    {
+      "id": 4,
+      "text": "Can you please update my shipping address for future orders?",
+      "category": "Others",
+      "description": "Address update request"
+    },
+    {
+      "id": 5,
+      "text": "There seems to be an error in my monthly subscription charge.",
+      "category": "Billing",
+      "description": "Billing error complaint"
+    },
+    {
+      "id": 6,
+      "text": "The software keeps crashing when I try to export reports.",
+      "category": "Technical Support",
+      "description": "Software stability issue"
+    },
+    {
+      "id": 7,
+      "text": "Your customer service team was extremely helpful yesterday.",
+      "category": "Feedback",
+      "description": "Positive feedback about customer service"
+    },
+    {
+      "id": 8,
+      "text": "When will the new product features be available?",
+      "category": "Others",
+      "description": "Product feature inquiry"
+    },
+    {
+      "id": 9,
+      "text": "Why was I charged twice for the same service?",
+      "category": "Billing",
+      "description": "Duplicate charge issue"
+    },
+    {
+      "id": 10,
+      "text": "I can't log into my account even with the correct password.",
+      "category": "Technical Support",
+      "description": "Login authentication problem"
+    }
+  ],
+  "categories": ["Billing", "Technical Support", "Feedback", "Others"]
+}
